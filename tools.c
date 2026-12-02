@@ -22,7 +22,6 @@ void set_state_to_file(const char* file, int state) {
 int resource_capture(const char* res) {
 	
 	if(get_state_from_file(res) == 1) {
-		printf("\033[2J\033[H");
 		printf("Семафор %s закрыт!\n", res);
 		return 0;	
 	}
