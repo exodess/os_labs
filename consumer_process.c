@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include <unistd.h>
 #include "tool.h"
 
 int main(void) {
@@ -20,6 +19,6 @@ int main(void) {
 		resource_free(COMMON_ACESS);
 		
 		printf("Чтение закончено\n");
-		sleep(2);
+		SLEEP_MS(2000);
 	}
 }
