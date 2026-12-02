@@ -1,12 +1,10 @@
 #include <stdio.h>
-#include <unistd.h>
 #include <assert.h>
 #include "tool.h"
 
 int main(void) {
 	set_state_to_file(READ_FIELD, 0);
 	set_state_to_file(COMMON_ACCESS, 1);
-	printf("\033[2J\033[H");
 	
 	int m;
 	printf("Введите размер стека: ");
@@ -35,6 +33,6 @@ int main(void) {
 		
 		printf("Запись в ячейку закончена. Записано %d/%d ячеек\n\n",
 			m - get_state_from_file(WRITE_FIELD), m);
-		sleep(1);
+		SLEEP_MS(1000);
 	}
 }
