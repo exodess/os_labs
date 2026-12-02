@@ -1,4 +1,5 @@
 #include <iostream>
+#include <locale>
 
 #define ADD_KEY 'a'
 #define REMOVE_KEY 'r'
@@ -42,6 +43,7 @@ char user_input() {
 }
 
 int main(void) {
+	setlocale(LC_ALL, ".UTF8");
 	std::size_t stack_size{0};
 	
 	std::cout << "Введите размер стека: ";

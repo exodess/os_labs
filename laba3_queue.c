@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <locale.h>
 
 #define ADD_KEY 'a'
 #define REMOVE_KEY 'r'
@@ -21,6 +22,7 @@ void delete_queue(QUEUE_T* ptr);
 void print_info();
 
 int main(void) {
+	setlocale(LC_ALL, ".UTF8");
 	char user_input = ' ';
 	QUEUE_T* queue = init_queue();
 
