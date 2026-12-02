@@ -9,9 +9,9 @@
     #define SLEEP_MS(ms) usleep((ms) * 1000)
 #endif
 
-#define READ_FIELD "source/read_state"
-#define WRITE_FIELD "source/write_state"
-#define COMMON_ACCESS "source/common"
+#define READ_FIELD "read_state"
+#define WRITE_FIELD "write_state"
+#define COMMON_ACCESS "common"
 
 int resource_capture(const char*); // P
 void resource_free(const char*); // V
