@@ -1,7 +1,10 @@
 #include <stdio.h>
+#include <locale.h>
 #include "tool.h"
 
 int main(void) {
+	setlocale(LC_ALL, ".UTF8");
+
 	while(1) {
 		printf("Попытка чтения из критической области\n");
 		if(!resource_capture(COMMON_ACCESS)) {

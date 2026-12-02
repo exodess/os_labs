@@ -1,8 +1,10 @@
 #include <stdio.h>
 #include <assert.h>
+#include <locale.h>
 #include "tool.h"
 
 int main(void) {
+	setlocale(LC_ALL, ".UTF8");
 	set_state_to_file(READ_FIELD, 0);
 	set_state_to_file(COMMON_ACCESS, 1);
 	
