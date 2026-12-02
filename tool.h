@@ -1,9 +1,9 @@
 #ifndef TOOLS_H_
 #define TOOLS_H_
 
-#define READ_FIELD "source/read_state"
-#define WRITE_FIELD "source/write_state"
-#define COMMON_ACESS "source/common"
+#define READ_FIELD "read_state"
+#define WRITE_FIELD "write_state"
+#define COMMON_ACESS "common"
 
 int resource_capture(const char*); // P
 void resource_free(const char*); // V
