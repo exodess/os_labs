@@ -1,5 +1,6 @@
 #include "tool.h"
 #include <stdio.h>
+#include <string.h>
 
 int get_state_from_file(const char* file) {
 	FILE* f = fopen(file, "r");
