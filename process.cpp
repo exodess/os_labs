@@ -19,6 +19,8 @@ int main(int argc, const char * argv[]) {
 
     std::string num_str = argv[1];
     int num = std::stoi(num_str);
+
+    std::cout << "Процесс " << num << " начинает свою работу" << std::endl;
     set_value_to_file(FILE(num), 0);
 
     while (true) {
@@ -30,9 +32,16 @@ int main(int argc, const char * argv[]) {
         int other_num = (num == 1) ? 2 : 1;
 
         if (get_user_input() == EXIT) break;
-        std::cout << "(2) Проверка F(i - 1)" << std::endl;
-        if (get_value_from_file(FILE(other_num)))
-            continue;
+        std::cout << "(2) Проверка F(j), j = 1 ... (i - 1)" << std::endl;
+        bool is_next = true;
+        for (int j = 1; j < (num - 1); ++j) {
+            if (get_value_from_file(FILE(other_num))) {
+                is_next = false;
+                break;
+            }
+        }
+
+        if (!is_next) continue;
 
         if (get_user_input() == EXIT) break;
         std::cout << "(3) Проверка ZR" << std::endl;
